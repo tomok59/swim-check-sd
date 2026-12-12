@@ -1,0 +1,4 @@
+# Extra tools for your own machine: notebooks and charts
+-r requirements.txt
+jupyterlab
+matplotlib

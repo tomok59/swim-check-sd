@@ -1,0 +1,24 @@
+version: 2
+
+models:
+  - name: stg_river_flow
+    columns:
+      - name: date
+        data_tests: [unique, not_null]
+  - name: stg_rain
+    columns:
+      - name: date
+        data_tests: [unique, not_null]
+  - name: stg_tides_daily
+    columns:
+      - name: date
+        data_tests: [unique, not_null]
+  - name: stg_currents
+    columns:
+      - name: date
+        data_tests: [unique, not_null]
+  - name: daily_drivers
+    description: One row per day with every environmental driver and rolling features.
+    columns:
+      - name: date
+        data_tests: [unique, not_null]

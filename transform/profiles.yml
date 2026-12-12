@@ -1,0 +1,10 @@
+# dbt connection settings. Run dbt from the repo root, for example:
+#   dbt build --project-dir transform --profiles-dir transform
+# Paths below are relative to the repo root.
+swim_check:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: warehouse/swim.duckdb
+      threads: 4

@@ -1,0 +1,25 @@
+version: 2
+
+# Each source is a Parquet file written by a script in ingest/.
+sources:
+  - name: processed
+    config:
+      meta:
+        external_location: "data/processed/{name}.parquet"
+    tables:
+      - name: river_flow
+        description: Daily mean Tijuana River discharge, USGS 11013500 (ingest/river_flow.py)
+      - name: rain
+        description: Daily rain and wind at the river mouth, Open-Meteo (ingest/rain.py)
+      - name: rain_forecast
+        description: 3-day rain forecasts, one set per issue date (ingest/rain.py)
+      - name: tides_hilo
+        description: High and low tide predictions, NOAA station 9410170 (ingest/tides.py)
+      - name: currents
+        description: Daily mean HF radar surface currents off the river mouth (ingest/currents.py)
+      - name: beachwatch_stations
+        description: Beach Watch monitoring stations, San Diego County (ingest/beachwatch.py)
+      - name: beachwatch_postings
+        description: Beach Watch advisories and closures, San Diego County (ingest/beachwatch.py)
+      - name: beachwatch_results
+        description: Beach Watch bacteria results, San Diego County (ingest/beachwatch.py)

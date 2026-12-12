@@ -1,0 +1,21 @@
+name: swim_check
+version: "0.1.0"
+profile: swim_check
+
+model-paths: ["models"]
+test-paths: ["tests"]
+target-path: "target"
+
+flags:
+  send_anonymous_usage_stats: false
+
+vars:
+  # First day of the daily feature table. Keep in step with ingest/common.py.
+  history_start: "2015-01-01"
+
+models:
+  swim_check:
+    staging:
+      +materialized: view
+    marts:
+      +materialized: table

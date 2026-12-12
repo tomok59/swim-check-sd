@@ -1,0 +1,7 @@
+# What the pipeline needs (also installed by GitHub Actions)
+duckdb>=1.1
+pandas>=2.2
+pyarrow>=16
+requests>=2.32
+dataretrieval>=1.5      # USGS Water Data API (river flow)
+dbt-duckdb>=1.9
